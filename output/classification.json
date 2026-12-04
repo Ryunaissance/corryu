@@ -16,10 +16,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7068,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "AAUM": {
     "sector_id": "S04",
@@ -47,10 +45,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6765,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "ACWI": {
     "sector_id": "S01",
@@ -96,10 +92,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.8291,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "AGEM": {
     "sector_id": "S12",
@@ -256,10 +250,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6715,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "AIVL": {
     "sector_id": "S07",
@@ -332,10 +324,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.5977,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "ARGT": {
     "sector_id": "S12",
@@ -457,10 +447,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.784,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "ASHR": {
     "sector_id": "S12",
@@ -871,10 +859,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
     "r_anchor": 0.9533,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "BBEM": {
     "sector_id": "S12",
@@ -1018,10 +1004,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6134,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "BELT": {
     "sector_id": "S01",
@@ -1062,10 +1046,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.5657,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "BFOR": {
     "sector_id": "S13",
@@ -1182,10 +1164,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.4469,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "BITB": {
     "sector_id": "S21",
@@ -1362,10 +1342,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7556,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "BND": {
     "sector_id": "S14",
@@ -1482,10 +1460,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6345,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "BRRR": {
     "sector_id": "S21",
@@ -1894,10 +1870,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.2366,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CA": {
     "sector_id": "S14",
@@ -1936,10 +1910,8 @@
     "asset_class": "REAL_ASSETS",
     "method": "manual_override",
     "r_anchor": 0.2782,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CATF": {
     "sector_id": "S14",
@@ -1967,10 +1939,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.5636,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CCNR": {
     "sector_id": "S11",
@@ -2018,10 +1988,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.844,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CFA": {
     "sector_id": "S07",
@@ -2058,10 +2026,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7411,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CHIQ": {
     "sector_id": "S12",
@@ -2069,10 +2035,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6916,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CHPS": {
     "sector_id": "S02",
@@ -2173,10 +2137,8 @@
     "asset_class": "THEMATIC",
     "method": "fallback",
     "r_anchor": 0.4557,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "CNYA": {
     "sector_id": "S12",
@@ -2414,10 +2376,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6847,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "DBO": {
     "sector_id": "S19",
@@ -3038,10 +2998,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.5644,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "DSI": {
     "sector_id": "S01",
@@ -3078,10 +3036,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.8553,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "DTH": {
     "sector_id": "S11",
