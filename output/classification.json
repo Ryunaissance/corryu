@@ -199,7 +199,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.9043,
+    "r_anchor": 0.9042,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -580,7 +580,7 @@
     "sector_name": "에너지/원자재",
     "asset_class": "REAL_ASSETS",
     "method": "correlation",
-    "r_anchor": 0.8364,
+    "r_anchor": 0.8366,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -655,7 +655,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8176,
+    "r_anchor": 0.8131,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -741,7 +741,7 @@
     "sector_name": "단기채/현금성",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.5276,
+    "r_anchor": 0.5376,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -959,7 +959,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7402,
+    "r_anchor": 0.7404,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -1617,7 +1617,7 @@
     "sector_name": "하이일드/신흥채",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.969,
+    "r_anchor": 0.9688,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -1695,7 +1695,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.846,
+    "r_anchor": 0.8462,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -1704,7 +1704,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8018,
+    "r_anchor": 0.8021,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -1713,7 +1713,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8723,
+    "r_anchor": 0.8726,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -1744,7 +1744,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8038,
+    "r_anchor": 0.804,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -2312,7 +2312,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8842,
+    "r_anchor": 0.8843,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -2583,7 +2583,7 @@
     "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.7718,
+    "r_anchor": 0.7738,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -2718,7 +2718,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8462,
+    "r_anchor": 0.8469,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -2865,7 +2865,7 @@
     "sector_name": "국제선진국",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7134,
+    "r_anchor": 0.7137,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -3168,7 +3168,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8376,
+    "r_anchor": 0.8378,
     "is_legacy": true,
     "legacy_reasons": [
       "LOW_AUM"
@@ -3208,7 +3208,7 @@
     "sector_name": "인버스/숏",
     "asset_class": "ALTERNATIVE",
     "method": "correlation",
-    "r_anchor": 0.5554,
+    "r_anchor": 0.5562,
     "is_legacy": true,
     "legacy_reasons": [
       "LOW_AUM"
@@ -3219,7 +3219,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.9173,
+    "r_anchor": 0.9174,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -3586,7 +3586,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.669,
+    "r_anchor": 0.6637,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -3981,7 +3981,7 @@
     "sector_name": "부동산/REITs",
     "asset_class": "REAL_ASSETS",
     "method": "correlation",
-    "r_anchor": 0.8614,
+    "r_anchor": 0.8581,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -4207,7 +4207,7 @@
     "sector_name": "소재",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8552,
+    "r_anchor": 0.8551,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -4607,7 +4607,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.7552,
+    "r_anchor": 0.7556,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -5208,7 +5208,7 @@
     "sector_name": "단기채/현금성",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.8991,
+    "r_anchor": 0.8996,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -5248,7 +5248,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.7818,
+    "r_anchor": 0.7821,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -5522,7 +5522,7 @@
     "sector_name": "단기채/현금성",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.2428,
+    "r_anchor": 0.2399,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -5661,7 +5661,7 @@
     "sector_name": "헬스케어",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8789,
+    "r_anchor": 0.8788,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -6282,7 +6282,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7016,
+    "r_anchor": 0.7015,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -6347,7 +6347,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7525,
+    "r_anchor": 0.7526,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -7166,7 +7166,7 @@
     "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.8457,
+    "r_anchor": 0.8455,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -7177,7 +7177,7 @@
     "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.9226,
+    "r_anchor": 0.9223,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -7188,7 +7188,7 @@
     "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.9466,
+    "r_anchor": 0.9467,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -7199,7 +7199,7 @@
     "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.9615,
+    "r_anchor": 0.9611,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -7221,7 +7221,7 @@
     "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.968,
+    "r_anchor": 0.9682,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -7312,7 +7312,7 @@
     "sector_name": "하이일드/신흥채",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8324,
+    "r_anchor": 0.8318,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -8892,7 +8892,7 @@
     "sector_name": "단기채/현금성",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.5305,
+    "r_anchor": 0.5281,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -9391,7 +9391,7 @@
     "sector_name": "산업재",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.6078,
+    "r_anchor": 0.6085,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -9522,7 +9522,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.9484,
+    "r_anchor": 0.9481,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -9644,7 +9644,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8656,
+    "r_anchor": 0.8676,
     "is_legacy": true,
     "legacy_reasons": [
       "LOW_AUM"
@@ -9866,7 +9866,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8635,
+    "r_anchor": 0.8642,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -9886,7 +9886,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.891,
+    "r_anchor": 0.8917,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -9981,7 +9981,7 @@
     "sector_name": "부동산/REITs",
     "asset_class": "REAL_ASSETS",
     "method": "keyword",
-    "r_anchor": 0.6317,
+    "r_anchor": 0.6318,
     "is_legacy": true,
     "legacy_reasons": [
       "LOW_AUM"
@@ -10359,7 +10359,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.9732,
+    "r_anchor": 0.9729,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10368,7 +10368,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.971,
+    "r_anchor": 0.9708,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10446,7 +10446,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.9464,
+    "r_anchor": 0.9458,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10455,7 +10455,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.6909,
+    "r_anchor": 0.691,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10464,7 +10464,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8356,
+    "r_anchor": 0.8338,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10473,7 +10473,7 @@
     "sector_name": "금융",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.647,
+    "r_anchor": 0.6471,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10677,7 +10677,7 @@
     "sector_name": "소재",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.9021,
+    "r_anchor": 0.9031,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -10930,10 +10930,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7365,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "PGX": {
     "sector_id": "S09",
@@ -10978,7 +10976,7 @@
     "sector_name": "금/귀금속",
     "asset_class": "REAL_ASSETS",
     "method": "keyword",
-    "r_anchor": 0.9722,
+    "r_anchor": 0.9721,
     "is_legacy": true,
     "legacy_reasons": [
       "MANUAL"
@@ -11132,11 +11130,9 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.5604,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "r_anchor": 0.5606,
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "PSCH": {
     "sector_id": "S13",
@@ -11162,10 +11158,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.5049,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "PSI": {
     "sector_id": "S02",
@@ -11192,7 +11186,7 @@
     "sector_name": "금/귀금속",
     "asset_class": "REAL_ASSETS",
     "method": "keyword",
-    "r_anchor": 0.7792,
+    "r_anchor": 0.7789,
     "is_legacy": true,
     "legacy_reasons": [
       "MANUAL"
@@ -11235,10 +11229,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
     "r_anchor": 0.7523,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "PTEU": {
     "sector_id": "S11",
@@ -11246,10 +11238,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.4337,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "PTF": {
     "sector_id": "S02",
@@ -11283,7 +11273,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.4751,
+    "r_anchor": 0.4753,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -11293,10 +11283,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.9365,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "PVAL": {
     "sector_id": "S07",
@@ -11411,10 +11399,8 @@
     "asset_class": "EQUITY",
     "method": "manual_override",
     "r_anchor": 0.4104,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "QBF": {
     "sector_id": "S21",
@@ -11524,10 +11510,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
     "r_anchor": 0.9246,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "QLD": {
     "sector_id": "S02",
@@ -11644,10 +11628,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
     "r_anchor": 0.3395,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "QSML": {
     "sector_id": "S13",
@@ -11725,7 +11707,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.6769,
+    "r_anchor": 0.6776,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -11746,10 +11728,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6733,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RDIV": {
     "sector_id": "S04",
@@ -11828,10 +11808,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.5592,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "REZ": {
     "sector_id": "S20",
@@ -11849,22 +11827,18 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.9571,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "r_anchor": 0.9573,
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RFDA": {
     "sector_id": "S01",
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8039,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "r_anchor": 0.8032,
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RFEU": {
     "sector_id": "S11",
@@ -11880,11 +11854,9 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.8548,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "r_anchor": 0.8547,
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RFG": {
     "sector_id": "S13",
@@ -11901,10 +11873,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
     "r_anchor": 0.8425,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RING": {
     "sector_id": "S18",
@@ -11932,10 +11902,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.5752,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RNTY": {
     "sector_id": "S20",
@@ -12107,7 +12075,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.7969,
+    "r_anchor": 0.7967,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -12186,10 +12154,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.3647,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "RXL": {
     "sector_id": "S03",
@@ -12477,10 +12443,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.6805,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SDG": {
     "sector_id": "S11",
@@ -12515,10 +12479,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.1356,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SDS": {
     "sector_id": "S22",
@@ -12615,10 +12577,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
     "r_anchor": 0.3788,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SHLD": {
     "sector_id": "S18",
@@ -12764,10 +12724,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7828,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SKYY": {
     "sector_id": "S02",
@@ -12793,10 +12751,8 @@
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
     "r_anchor": 0.065,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SLV": {
     "sector_id": "S18",
@@ -12912,7 +12868,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7141,
+    "r_anchor": 0.7131,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -12950,7 +12906,7 @@
     "sector_name": "단기채/현금성",
     "asset_class": "FIXED_INCOME",
     "method": "keyword",
-    "r_anchor": 0.3146,
+    "r_anchor": 0.3131,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -13071,10 +13027,8 @@
     "asset_class": "REAL_ASSETS",
     "method": "manual_override",
     "r_anchor": 0.2706,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SPAB": {
     "sector_id": "S14",
@@ -13338,10 +13292,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.8983,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SPY": {
     "sector_id": "S01",
@@ -13454,10 +13406,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.5756,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SRVR": {
     "sector_id": "S20",
@@ -13476,10 +13426,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.7402,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "SSO": {
     "sector_id": "S01",
@@ -13544,11 +13492,11 @@
     ]
   },
   "STXT": {
-    "sector_id": "S14",
-    "sector_name": "투자등급 채권",
+    "sector_id": "S17",
+    "sector_name": "TIPS/인플레이션",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.9302,
+    "r_anchor": 0.9332,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -13644,7 +13592,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.7911,
+    "r_anchor": 0.7912,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -13653,11 +13601,9 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.8864,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "r_anchor": 0.8869,
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "TBLL": {
     "sector_id": "S15",
@@ -13674,10 +13620,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6413,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "TBUX": {
     "sector_id": "S15",
@@ -13773,11 +13717,9 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.7976,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "r_anchor": 0.7994,
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "TFLO": {
     "sector_id": "S15",
@@ -14083,10 +14025,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.8463,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UBR": {
     "sector_id": "S12",
@@ -14094,10 +14034,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7056,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UCO": {
     "sector_id": "S19",
@@ -14122,7 +14060,7 @@
     "sector_name": "투자등급 채권",
     "asset_class": "FIXED_INCOME",
     "method": "correlation",
-    "r_anchor": 0.9648,
+    "r_anchor": 0.9645,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -14134,10 +14072,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6604,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UDI": {
     "sector_id": "S04",
@@ -14224,7 +14160,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.6946,
+    "r_anchor": 0.6942,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -14245,10 +14181,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6972,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UPW": {
     "sector_id": "S08",
@@ -14256,10 +14190,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.9907,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "URA": {
     "sector_id": "S19",
@@ -14413,7 +14345,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7534,
+    "r_anchor": 0.7533,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -14519,10 +14451,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.9907,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UVIX": {
     "sector_id": "S22",
@@ -14541,10 +14471,8 @@
     "asset_class": "ALTERNATIVE",
     "method": "keyword",
     "r_anchor": 0.5334,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UWM": {
     "sector_id": "S13",
@@ -14572,10 +14500,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.7944,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "UYG": {
     "sector_id": "S04",
@@ -14591,7 +14517,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.7098,
+    "r_anchor": 0.7099,
     "is_legacy": false,
     "legacy_reasons": []
   },
@@ -14865,10 +14791,8 @@
     "asset_class": "EQUITY",
     "method": "correlation",
     "r_anchor": 0.6511,
-    "is_legacy": true,
-    "legacy_reasons": [
-      "LOW_AUM"
-    ]
+    "is_legacy": false,
+    "legacy_reasons": []
   },
   "VIG": {
     "sector_id": "S01",
@@ -15492,7 +15416,7 @@
     "sector_name": "US 대형주 종합",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.9623,
+    "r_anchor": 0.9621,
     "is_legacy": true,
     "legacy_reasons": [
       "SHORT_HISTORY"
@@ -15738,7 +15662,7 @@
     "sector_name": "중소형주",
     "asset_class": "EQUITY",
     "method": "correlation",
-    "r_anchor": 0.6977,
+    "r_anchor": 0.6981,
     "is_legacy": false,
     "legacy_reasons": []
   },
